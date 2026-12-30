@@ -1,0 +1,76 @@
+{
+ "governorate": "البحر الأحمر",
+ "governorate_en": "Red Sea",
+ "source": {
+  "title": "Ticket prices for visiting Archaeological sites and Museums — Ministry of Tourism and Antiquities",
+  "url": "https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf",
+  "read_on": "2026-12-20",
+  "note": "Column order in the PDF is Egyptian, Egyptian student, Foreign, Foreign student. Recorded as pr=[foreign, foreignStudent, egyptian, egyptianStudent]. A dash or a missing cell is left empty, never zero."
+ },
+ "sites": [
+  {
+   "id": "rs1",
+   "ar": "قلعة القصير",
+   "en": "Al-Quseir Citadel",
+   "cat": "موقع أثري",
+   "hours": "9:00 ص – 5:00 م",
+   "b": "قلعة عثمانية على ساحل القصير، بناها السلطان سليم.",
+   "bEn": "An Ottoman fort on the Quseir shore, built under Sultan Selim.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    100,
+    50,
+    10,
+    5
+   ]
+  },
+  {
+   "id": "rs2",
+   "ar": "متحف الغردقة",
+   "en": "Hurghada Museum",
+   "cat": "متحف",
+   "hours": "10:00 ص – 1:00 م · 5:00 م – 11:00 م",
+   "b": "متحف في الغردقة يعرض آثارًا مصرية بجانب البحر.",
+   "bEn": "A museum in Hurghada showing Egyptian antiquities by the sea.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    300,
+    150,
+    80,
+    40
+   ],
+   "img": "img/sites/rs2.jpg",
+   "credit": "دنيا / Public domain / ويكيميديا كومنز"
+  },
+  {
+   "id": "rs3",
+   "ar": "دير الأنبا بولا",
+   "en": "Monastery of St Paul",
+   "cat": "موقع أثري",
+   "hours": "مواعيد الزيارة من الدير",
+   "b": "دير في الصحراء الشرقية، والقائمة الرسمية لا تطبع له سعرًا.",
+   "bEn": "A monastery in the Eastern Desert; the official list prints no price for it.",
+   "tags": [
+    "السعر غير مطبوع"
+   ]
+  },
+  {
+   "id": "rs4",
+   "ar": "دير الأنبا أنطونيوس",
+   "en": "Monastery of St Anthony",
+   "cat": "موقع أثري",
+   "hours": "مواعيد الزيارة من الدير",
+   "b": "أقدم دير في مصر، في جبل عند ساحل البحر الأحمر، ولا سعر مطبوع له في القائمة.",
+   "bEn": "The oldest monastery in Egypt, on the Red Sea mountains, with no printed price in the list.",
+   "tags": [
+    "السعر غير مطبوع"
+   ],
+   "img": "img/sites/rs4.jpg",
+   "credit": "Alena Belova for Exhibo / CC BY-SA 4.0 / ويكيميديا كومنز"
+  }
+ ]
+}

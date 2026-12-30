@@ -1,0 +1,51 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#262321">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="عرفني">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+
+<title>Arafni — عرفني</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Cairo',sans-serif;background:#FFFFFF;color:#FFFFFF}
+.wrap{max-width:520px;margin:0 auto;min-height:100vh;background:#FFFFFF;padding-bottom:30px}
+.hero{position:relative;height:340px;overflow:hidden;border-radius:0 0 26px 26px;background:#262321 url('img/karnak.jpg') center/cover no-repeat}
+.hero .himg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;animation:kbz 24s ease-in-out infinite alternate}
+@keyframes kbz{from{transform:scale(1.02)}to{transform:scale(1.14)}}
+@media (prefers-reduced-motion: reduce){.hero .himg{animation:none}}
+.ov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(38,35,32,.35),rgba(38,35,32,.95))}
+.hc{position:absolute;left:0;right:0;bottom:22px;text-align:center;z-index:2}
+.hc img{height:78px;margin:0 auto 8px;display:block;}
+.hc .bn{font-weight:900;font-size:32px}
+.hc .bs{color:#e2672b;font-weight:700;font-size:12.5px;letter-spacing:3px;margin-top:2px}
+.body{padding:22px 20px 0}
+.lead{font-size:15px;line-height:1.8;color:rgba(36,31,27,.85);text-align:center}
+.feat{display:flex;gap:12px;align-items:flex-start;margin-top:16px;background:#fff;border:1px solid #e7e1d9;border-radius:16px;padding:14px}
+.feat .ic{width:38px;height:38px;border-radius:12px;background:#e2672b;color:#262321;display:flex;align-items:center;justify-content:center;font-weight:900;flex:0 0 auto}
+.feat .t{font-weight:900;font-size:15px;color:#262321}
+.feat .d{font-size:12.5px;color:rgba(36,31,27,.6);margin-top:3px;line-height:1.6}
+.btn{display:block;text-align:center;text-decoration:none;margin:22px 0 10px;background:#e2672b;color:#262321;border-radius:18px;padding:18px;font-weight:900;font-size:18px}
+.hint{text-align:center;font-size:12px;color:rgba(36,31,27,.5);line-height:1.7}
+</style></head><body>
+<div class="wrap">
+  <div class="hero">
+    <img class="himg" src="img/karnak.jpg" alt="">
+    <div class="ov"></div>
+    <div class="hc"><img src="img/logo-header.png" alt="Arafni"><div class="bn">Arafni</div><div class="bs">عرفني</div></div>
+  </div>
+  <div class="body">
+    <div class="lead">مرشد محلي من المكان نفسه. استمع إلى عينة ٣٠ ثانية من صوته قبل الحجز، واحجز بالساعة.</div>
+    <div class="feat"><div class="ic">١</div><div><div class="t">اعرف المكان الأول</div><div class="d">مواعيد الزيارة، وسعر التذكرة الرسمي، وأفضل وقت للزيارة.</div></div></div>
+    <div class="feat"><div class="ic">٢</div><div><div class="t">امسح واعرف</div><div class="d">كود QR عند كل أثر، تفتح منه المرشدين الذين سجلوا عينات على النقش نفسه.</div></div></div>
+    <div class="feat"><div class="ic">٣</div><div><div class="t">احجز في دقيقة</div><div class="d">مرشد بالساعة، تسمع صوته أولًا، ثم تختار بعد الحجز: يسير معك، أو تسمع شرحه المسجل وتسير وحدك.</div></div></div>
+    <a class="btn" href="index.html">افتح التطبيق</a>
+    <div class="hint" style="margin-top:10px">أسماء المرشدين وأرقام التراخيص في هذا العرض نماذج، والحجز والدفع غير مفعّلين بعد.</div>
+<div class="hint">يفتح على الهاتف مباشرة. من كروم: النقاط الثلاث ← إضافة إلى الشاشة الرئيسية.</div>
+  </div>
+</div><script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}</script>
+</body></html>

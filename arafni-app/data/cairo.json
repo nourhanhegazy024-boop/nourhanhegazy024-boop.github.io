@@ -1,0 +1,150 @@
+{
+ "governorate": "القاهرة",
+ "governorate_en": "Cairo",
+ "source": {
+  "title": "Ticket prices for visiting Archaeological sites and Museums — Ministry of Tourism and Antiquities",
+  "url": "https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf",
+  "read_on": "2026-12-20",
+  "note": "Prices and hours row by row from the Ministry list. Entries the list marks with a dash are recorded as free entry or as no printed Egyptian price, never as zero. Stops come from what is inside each monument."
+ },
+ "sites": [
+  {
+   "id": "c1",
+   "ar": "مسجد ابن طولون",
+   "en": "Mosque of Ibn Tulun",
+   "cat": "موقع أثري",
+   "free": 1,
+   "hours": "9:00 ص – 5:00 م"
+  },
+  {
+   "id": "c2",
+   "ar": "النيلومتر",
+   "en": "Nilometer",
+   "cat": "موقع أثري",
+   "p": 120,
+   "pr": [
+    120,
+    60,
+    20,
+    10
+   ],
+   "hours": "9:00 ص – 5:00 م"
+  },
+  {
+   "id": "c3",
+   "ar": "متحف الفن الإسلامي",
+   "en": "Museum of Islamic Art",
+   "cat": "متحف",
+   "p": 340,
+   "pr": [
+    340,
+    170,
+    20,
+    10
+   ],
+   "hours": "9:00 ص – 5:00 م"
+  },
+  {
+   "id": "c4",
+   "ar": "المتحف القومي للحضارة المصرية",
+   "en": "National Museum of Egyptian Civilization",
+   "cat": "متحف",
+   "p": 550,
+   "pr": [
+    550,
+    300,
+    90,
+    45
+   ],
+   "hours": "9:00 ص – 5:00 م"
+  },
+  {
+   "id": "c5",
+   "ar": "الكنيسة المعلقة",
+   "en": "The Hanging Church",
+   "cat": "موقع أثري",
+   "free": 1,
+   "hours": "9:00 ص – 4:00 م"
+  },
+  {
+   "id": "c6",
+   "ar": "كنيسة أبي سرجة",
+   "en": "Abu Serga Church",
+   "cat": "موقع أثري",
+   "free": 1,
+   "hours": "9:00 ص – 4:00 م"
+  },
+  {
+   "id": "c7",
+   "ar": "معبد بن عزرا",
+   "en": "Ben Ezra Synagogue",
+   "cat": "موقع أثري",
+   "free": 1,
+   "hours": "9:00 ص – 4:00 م"
+  },
+  {
+   "id": "c8",
+   "ar": "مسجد عمرو بن العاص",
+   "en": "Mosque of Amr ibn al-As",
+   "cat": "موقع أثري",
+   "free": 1,
+   "hours": "9:00 ص – 4:00 م"
+  },
+  {
+   "id": "c9",
+   "ar": "قصر المنيل",
+   "en": "Manial Palace",
+   "cat": "متحف",
+   "p": 220,
+   "pr": [
+    220,
+    110,
+    60,
+    20
+   ],
+   "hours": "9:00 ص – 5:00 م"
+  },
+  {
+   "id": "c10",
+   "ar": "متحف جاير أندرسون",
+   "en": "Gayer-Anderson Museum",
+   "cat": "متحف",
+   "p": 100,
+   "pr": [
+    100,
+    50,
+    10,
+    5
+   ],
+   "hours": "9:00 ص – 5:00 م"
+  },
+  {
+   "id": "c11",
+   "ar": "شارع المعز",
+   "en": "Al-Mu'izz Street",
+   "cat": "موقع أثري",
+   "p": 220,
+   "pr": [
+    220,
+    110,
+    20,
+    10
+   ],
+   "hours": "9:00 ص – 5:00 م"
+  },
+  {
+   "id": "c12",
+   "ar": "متحف المركبات الملكية",
+   "en": "Royal Carriages Museum",
+   "cat": "متحف",
+   "p": 300,
+   "pr": [
+    300,
+    150,
+    30,
+    10
+   ],
+   "hours": "9:00 ص – 5:00 م"
+  }
+ ]
+}

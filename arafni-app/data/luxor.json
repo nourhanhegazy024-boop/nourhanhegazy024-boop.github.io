@@ -1,0 +1,259 @@
+{
+ "governorate": "الأقصر",
+ "governorate_en": "Luxor",
+ "source": {
+  "title": "Ticket prices for visiting Archaeological sites and Museums — Ministry of Tourism and Antiquities",
+  "url": "https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf",
+  "read_on": "2026-12-20",
+  "note": "Prices and visiting hours are taken row by row from this list. Where the list has no price the entry says so instead of guessing. Stop names come from what is inside each monument, not from the price list."
+ },
+ "sites": [
+  {
+   "id": "l1",
+   "ar": "معابد الكرنك",
+   "en": "Karnak Temples",
+   "cat": "موقع أثري",
+   "eg": 40,
+   "eg_st": 20,
+   "fr": 600,
+   "fr_st": 300,
+   "hours": "6:00 ص – 5:00 م",
+   "existing": "s2"
+  },
+  {
+   "id": "l2",
+   "ar": "معبد الأقصر",
+   "en": "Luxor Temple",
+   "cat": "موقع أثري",
+   "eg": 40,
+   "eg_st": 20,
+   "fr": 500,
+   "fr_st": 250,
+   "hours": "7:00 ص – 8:00 م",
+   "existing": "s3"
+  },
+  {
+   "id": "l3",
+   "ar": "وادي الملوك",
+   "en": "Valley of the Kings",
+   "cat": "موقع أثري",
+   "eg": 60,
+   "eg_st": 30,
+   "fr": 750,
+   "fr_st": 375,
+   "hours": "6:00 ص – 5:00 م",
+   "existing": "s4"
+  },
+  {
+   "id": "l4",
+   "ar": "معبد حتشبسوت (الدير البحري)",
+   "en": "Temple of Hatshepsut",
+   "cat": "موقع أثري",
+   "eg": 40,
+   "eg_st": 20,
+   "fr": 440,
+   "fr_st": 220,
+   "hours": "6:00 ص – 5:00 م",
+   "existing": "s5"
+  },
+  {
+   "id": "l5",
+   "ar": "مدينة هابو",
+   "en": "Medinet Habu",
+   "cat": "موقع أثري",
+   "eg": 20,
+   "eg_st": 10,
+   "fr": 220,
+   "fr_st": 110,
+   "hours": "6:00 ص – 5:00 م",
+   "existing": "s6"
+  },
+  {
+   "id": "l6",
+   "ar": "وادي الملكات",
+   "en": "Valley of the Queens",
+   "cat": "موقع أثري",
+   "eg": 30,
+   "eg_st": 10,
+   "fr": 220,
+   "fr_st": 110,
+   "hours": "6:00 ص – 5:00 م"
+  },
+  {
+   "id": "l7",
+   "ar": "الرامسيوم",
+   "en": "Ramesseum",
+   "cat": "موقع أثري",
+   "eg": 20,
+   "eg_st": 10,
+   "fr": 220,
+   "fr_st": 110,
+   "hours": "6:00 ص – 5:00 م"
+  },
+  {
+   "id": "l8",
+   "ar": "دير المدينة",
+   "en": "Deir al-Medina",
+   "cat": "موقع أثري",
+   "eg": 10,
+   "eg_st": 5,
+   "fr": 220,
+   "fr_st": 110,
+   "hours": "6:00 ص – 5:00 م"
+  },
+  {
+   "id": "l9",
+   "ar": "مقبرتا مننا ونخت",
+   "en": "Tombs of Menna and Nakht",
+   "cat": "موقع أثري",
+   "eg": 20,
+   "eg_st": 10,
+   "fr": 200,
+   "fr_st": 100,
+   "hours": "6:00 ص – 5:00 م"
+  },
+  {
+   "id": "l10",
+   "ar": "مقبرتا رخميرع وسننفر",
+   "en": "Tombs of Rekhmire and Sennefer",
+   "cat": "موقع أثري",
+   "eg": 10,
+   "eg_st": 5,
+   "fr": 120,
+   "fr_st": 60,
+   "hours": "6:00 ص – 5:00 م"
+  },
+  {
+   "id": "l11",
+   "ar": "مقابر العساسيف",
+   "en": "Tombs of al-Asasif",
+   "cat": "موقع أثري",
+   "eg": 10,
+   "eg_st": 5,
+   "fr": 200,
+   "fr_st": 100,
+   "hours": "6:00 ص – 5:00 م"
+  },
+  {
+   "id": "l12",
+   "ar": "معبد سيتي الأول (القرنة)",
+   "en": "Temple of Sety I (Gurna)",
+   "cat": "موقع أثري",
+   "eg": 10,
+   "eg_st": 5,
+   "fr": 200,
+   "fr_st": 100,
+   "hours": "6:00 ص – 5:00 م"
+  },
+  {
+   "id": "l13",
+   "ar": "معبد مرنبتاح",
+   "en": "Temple of Merenptah",
+   "cat": "موقع أثري",
+   "eg": 10,
+   "eg_st": 5,
+   "fr": 100,
+   "fr_st": 50,
+   "hours": "6:00 ص – 5:00 م"
+  },
+  {
+   "id": "l14",
+   "ar": "تمثالا ممنون",
+   "en": "Colossi of Memnon",
+   "cat": "موقع أثري",
+   "eg": 0,
+   "eg_st": 0,
+   "fr": 0,
+   "fr_st": 0,
+   "hours": "6:00 ص – 5:00 م"
+  },
+  {
+   "id": "l15",
+   "ar": "مقبرة توت عنخ آمون",
+   "en": "Tomb of Tutankhamun",
+   "cat": "موقع أثري",
+   "eg": 40,
+   "eg_st": 20,
+   "fr": 700,
+   "fr_st": 350,
+   "hours": "6:00 ص – 5:00 م"
+  },
+  {
+   "id": "l16",
+   "ar": "مقبرة رمسيس الخامس والسادس",
+   "en": "Tomb of Ramesses V and VI",
+   "cat": "موقع أثري",
+   "eg": 30,
+   "eg_st": 10,
+   "fr": 220,
+   "fr_st": 110,
+   "hours": "6:00 ص – 5:00 م"
+  },
+  {
+   "id": "l17",
+   "ar": "مقبرة سيتي الأول",
+   "en": "Tomb of Sety I",
+   "cat": "موقع أثري",
+   "eg": 500,
+   "eg_st": 250,
+   "fr": 2000,
+   "fr_st": null,
+   "hours": "6:00 ص – 5:00 م"
+  },
+  {
+   "id": "l18",
+   "ar": "متحف الأقصر",
+   "en": "Luxor Museum",
+   "cat": "متحف",
+   "eg": 30,
+   "eg_st": 10,
+   "fr": 400,
+   "fr_st": 200,
+   "hours": "9:00 ص – 2:00 م، و5:00 – 9:00 م"
+  },
+  {
+   "id": "l19",
+   "ar": "متحف التحنيط",
+   "en": "Mummification Museum",
+   "cat": "متحف",
+   "eg": 20,
+   "eg_st": 5,
+   "fr": 220,
+   "fr_st": 110,
+   "hours": "9:00 ص – 2:00 م، و5:00 – 9:00 م"
+  },
+  {
+   "id": "l20",
+   "ar": "معبد موت",
+   "en": "Temple of Mut",
+   "cat": "موقع أثري",
+   "eg": 10,
+   "eg_st": 5,
+   "fr": 200,
+   "fr_st": 100,
+   "hours": "6:00 ص – 6:00 م"
+  },
+  {
+   "id": "l21",
+   "ar": "معبد إسنا",
+   "en": "Temple of Esna",
+   "cat": "موقع أثري",
+   "eg": 20,
+   "eg_st": 10,
+   "fr": 200,
+   "fr_st": 100,
+   "hours": "7:00 ص – 5:00 م"
+  },
+  {
+   "id": "l22",
+   "ar": "معبد طود",
+   "en": "Temple of Tod",
+   "cat": "موقع أثري",
+   "eg": 10,
+   "eg_st": 5,
+   "fr": 100,
+   "fr_st": 50,
+   "hours": "7:00 ص – 5:00 م"
+  }
+ ]
+}

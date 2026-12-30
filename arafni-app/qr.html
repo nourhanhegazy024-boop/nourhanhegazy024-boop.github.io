@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>عرفني · من الكود إلى التطبيق</title>
+<meta name="theme-color" content="#262321">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--navy:#262321;--navy2:#3a3632;--gold:#e2672b;--ink:#241f1b;--muted:#7c746b;--line:#e7e1d9;--bg:#f7f4f0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cairo','Segoe UI',system-ui,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:480px;margin:0 auto;padding-bottom:26px}
+.hero{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;padding:26px 20px 22px;border-radius:0 0 26px 26px;text-align:center}
+.hero img{width:74px;height:auto;display:block;margin:0 auto 8px}
+.brand{font-weight:900;font-size:26px;letter-spacing:.5px}
+.brand span{display:block;color:var(--gold);font-size:15px;font-weight:900;margin-top:2px}
+.slogan{margin-top:14px;font-size:19px;font-weight:900;line-height:1.6}
+.lead{margin:12px 4px 0;font-size:13.5px;line-height:1.95;color:rgba(255,255,255,.9)}
+.btns{padding:16px 14px 4px}
+.btn{display:block;width:100%;border:0;border-radius:15px;padding:15px;font-family:'Cairo';font-weight:900;font-size:15.5px;cursor:pointer;background:var(--gold);color:#fff}
+.btn2{display:block;width:100%;margin-top:10px;border:1.5px solid var(--gold);border-radius:15px;padding:13px;font-family:'Cairo';font-weight:900;font-size:14px;background:#fff;color:var(--navy);cursor:pointer}
+.hint{margin:10px 4px 0;font-size:11.5px;color:var(--muted);line-height:1.8;text-align:center}
+.steps{display:none;margin:12px 14px 0;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:0 4px 14px rgba(38,35,32,.05)}
+.steps.on{display:block}
+.steps h3{margin:0 0 8px;font-size:13.5px;color:var(--navy)}
+.steps ol{margin:0;padding:0 18px 0 0;font-size:12.5px;line-height:2;color:#5d554d}
+.sec{margin:20px 18px 8px;font-weight:900;font-size:14px;color:var(--gold)}
+.rows{margin:0 14px}
+.row{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:13px 14px;margin-bottom:9px;box-shadow:0 4px 14px rgba(38,35,32,.04)}
+.ico{flex:0 0 auto;width:38px;height:38px;border-radius:11px;background:linear-gradient(160deg,var(--navy),var(--navy2));display:flex;align-items:center;justify-content:center}
+.ico svg{width:20px;height:20px;fill:none;stroke:var(--gold);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.row b{display:block;font-size:13.5px;color:var(--navy);line-height:1.6}
+.row i{display:block;font-style:normal;font-size:12px;color:var(--muted);line-height:1.85;margin-top:2px}
+.strip{display:flex;gap:8px;justify-content:center;overflow-x:auto;padding:2px 14px 12px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip img{flex:0 0 auto;width:101px;height:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 6px 18px rgba(38,35,32,.10)}
+.note{margin:6px 18px 0;font-size:11.5px;color:var(--muted);line-height:1.9;text-align:center}
+.foot{margin:18px 18px 0;text-align:center;font-size:11px;color:#8b8379}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <img src="img/qr/logo.png" alt="عرفني">
+    <div class="brand">Arafni<span>عرفني</span></div>
+    <div class="slogan">تاريخٌ يُروى بأهله.</div>
+    <div class="lead">تطبيق سياحي: أسعار التذاكر والمواعيد الرسمية، وشرح مسموع للنقوش، ومرشد من المكان يُحجز بالساعة.</div>
+  </div>
+
+  <div class="btns">
+    <button class="btn" id="dl" onclick="download()">نزّل التطبيق</button>
+    <button class="btn2" onclick="location.href='index.html'">افتح التطبيق</button>
+    <div class="note">نسخة تجريبية شغّالة: الحجز والدفع لسه مش حقيقيين، والمرشدين والأسعار بتتحدّث من المصدر الرسمي.</div>
+    <div class="hint" id="hint">يُفتح من المتصفح مباشرة، ويُضاف إلى الشاشة الرئيسية في ثلاث خطوات.</div>
+  </div>
+
+  <div class="steps" id="steps">
+    <h3>أضف عرفني إلى الشاشة الرئيسية</h3>
+    <ol>
+      <li>افتح التطبيق في كروم على الهاتف.</li>
+      <li>اضغط النقاط الثلاث أعلى اليمين.</li>
+      <li>اختر «إضافة إلى الشاشة الرئيسية».</li>
+    </ol>
+  </div>
+
+  <div class="sec">ماذا يفعل عرفني</div>
+  <div class="rows">
+    <div class="row"><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></span><span><b>أسعار ومواعيد رسمية</b><i>تذكرة كل موقع ومواعيده من قائمة وزارة السياحة والآثار.</i></span></div>
+    <div class="row"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 20h1"/></svg></span><span><b>شرح مسموع بالكود</b><i>امسح رمز الموقع تسمع عينته بصوت مرشد من المكان، مجانًا وبلا حجز.</i></span></div>
+    <div class="row"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"/></svg></span><span><b>حجز مرشد بالساعة</b><i>مرشد مرخّص يسير معك ويشرح، أو تأخذ صوته المسجّل وتسير وحدك.</i></span></div>
+    <div class="row"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span><span><b>خريطة المواقع</b><i>كل موقع مسجّل على خريطة مصر. اضغط المحافظة، ثم المكان.</i></span></div>
+    <div class="row"><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span><span><b>مساعد تسأله</b><i>اسأل عن سعر تذكرة أو موعد أو مرشد، ويجيب من بيانات التطبيق وحدها.</i></span></div>
+  </div>
+
+  <div class="sec">من داخل التطبيق</div>
+  <div class="strip">
+    <img src="img/qr/shot-home.jpg" alt="الشاشة الرئيسية في عرفني">
+    <img src="img/qr/shot-gov.jpg" alt="صفحة محافظة فيها مواقعها">
+    <img src="img/qr/shot-bot.jpg" alt="المساعد يجيب عن سعر تذكرة">
+  </div>
+
+  <div class="note">الأسعار والمواعيد من بوابة وزارة السياحة والآثار egymonuments.com، مراجعة ٢٠ ديسمبر ٢٠٢٦.</div>
+  <div class="foot">عرفني · arafni-app.surge.sh</div>
+</div>
+
+<script>
+var installEvt=null;
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();installEvt=e;});
+function showSteps(msg){
+  var st=document.getElementById('steps');
+  st.classList.add('on');
+  document.getElementById('hint').textContent=msg;
+  st.scrollIntoView({behavior:'smooth',block:'center'});
+}
+function download(){
+  if(installEvt){
+    var ev=installEvt; installEvt=null;
+    try{ ev.prompt(); }catch(e){ showSteps('التثبيت المباشر لم يفتح في هذا المتصفح. الخطوات أدناه تضيفه إلى الشاشة الرئيسية.'); return; }
+    var p=ev.userChoice;
+    if(p&&p.then){
+      p.then(function(r){
+        if(r&&r.outcome==='dismissed'){ showSteps('لم يكتمل التثبيت. الخطوات أدناه تضيفه إلى الشاشة الرئيسية.'); }
+      }).catch(function(){
+        showSteps('التثبيت المباشر لم يفتح في هذا المتصفح. الخطوات أدناه تضيفه إلى الشاشة الرئيسية.');
+      });
+    }
+    return;
+  }
+  showSteps('التثبيت المباشر غير متاح في هذا المتصفح. الخطوات أدناه تضيفه إلى الشاشة الرئيسية.');
+}
+if('serviceWorker' in navigator){
+  window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});
+}
+</script>
+</body>
+</html>

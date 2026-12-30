@@ -1,0 +1,172 @@
+{
+ "governorate": "أسوان",
+ "governorate_en": "Aswan",
+ "source": {
+  "title": "Ticket prices for visiting Archaeological sites and Museums — Ministry of Tourism and Antiquities",
+  "url": "https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf",
+  "read_on": "2026-12-20",
+  "note": "Column order in the PDF is Egyptian, Egyptian student, Foreign, Foreign student. Recorded as pr=[foreign, foreignStudent, egyptian, egyptianStudent]. A dash or a missing cell is left empty, never zero."
+ },
+ "sites": [
+  {
+   "id": "as1",
+   "ar": "معابد أبو سمبل",
+   "en": "Abu Simbel Temples",
+   "cat": "موقع أثري",
+   "hours": "6:00 ص – 5:00 م",
+   "b": "معبدان منحوتان في الصخر على بحيرة ناصر، نُقلا في الستينيات إلى موقع أعلى.",
+   "bEn": "Two temples cut into the rock beside Lake Nasser, moved uphill in the 1960s.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    750,
+    375,
+    30,
+    10
+   ],
+   "img": "img/sites/as1.jpg",
+   "credit": "Diego Delso / CC BY-SA 4.0 / ويكيميديا كومنز"
+  },
+  {
+   "id": "as2",
+   "ar": "معبد فيلة",
+   "en": "Temple of Philae",
+   "cat": "موقع أثري",
+   "hours": "7:00 ص – 4:00 م",
+   "b": "معبد الإلهة إيزيس على جزيرة أجيلكيا، نُقل حجرًا حجرًا بعد بناء السد العالي.",
+   "bEn": "The temple of Isis on Agilkia island, moved stone by stone after the High Dam.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    550,
+    275,
+    40,
+    20
+   ],
+   "img": "img/sites/as2.jpg",
+   "credit": "Vyacheslav Argenberg / CC BY 4.0 / ويكيميديا كومنز"
+  },
+  {
+   "id": "as3",
+   "ar": "معبد إدفو",
+   "en": "Temple of Edfu",
+   "cat": "موقع أثري",
+   "hours": "من 5:00 ص · السبت والثلاثاء والخميس من 7:00 ص",
+   "b": "معبد حورس، ومن أكمل المعابد المصرية بقاءً.",
+   "bEn": "The temple of Horus, among the best preserved in Egypt.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    550,
+    275,
+    40,
+    20
+   ],
+   "img": "img/sites/as3.jpg",
+   "credit": "Silar / CC BY-SA 4.0 / ويكيميديا كومنز"
+  },
+  {
+   "id": "as4",
+   "ar": "معبد كوم أمبو",
+   "en": "Temple of Kom Ombo",
+   "cat": "موقع أثري",
+   "hours": "7:00 ص – 9:00 م",
+   "b": "معبد مزدوج لسوبك وحورس، على النيل مباشرة.",
+   "bEn": "A double temple for Sobek and Horus, right on the Nile.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    450,
+    225,
+    40,
+    20
+   ],
+   "img": "img/sites/as4.jpg",
+   "credit": "Olaf Tausch / CC BY 3.0 / ويكيميديا كومنز"
+  },
+  {
+   "id": "as5",
+   "ar": "المسلة الناقصة",
+   "en": "Unfinished Obelisk",
+   "cat": "موقع أثري",
+   "hours": "7:00 ص – 4:00 م",
+   "b": "مسلة لم تُكمل، بقيت في محجرها، وتوضح كيف كان الحجر يُقطع.",
+   "bEn": "An obelisk never finished, still in its quarry, showing how the stone was cut.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    220,
+    110,
+    20,
+    10
+   ],
+   "img": "img/sites/as5.jpg",
+   "credit": "Olaf Tausch / CC BY 3.0 / ويكيميديا كومنز"
+  },
+  {
+   "id": "as6",
+   "ar": "جزيرة إلفنتين",
+   "en": "Elephantine Island",
+   "cat": "موقع أثري",
+   "hours": "8:00 ص – 4:00 م",
+   "b": "جزيرة في وسط النيل بأسوان، وفيها آثار من عصور مختلفة.",
+   "bEn": "An island in the middle of the Nile at Aswan, with remains from several periods.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    200,
+    100,
+    20,
+    10
+   ],
+   "img": "img/sites/as6.jpg",
+   "credit": "Hatem Moushir / CC BY-SA 4.0 / ويكيميديا كومنز"
+  },
+  {
+   "id": "as7",
+   "ar": "قبة الهوا",
+   "en": "Qubbet al-Hawa",
+   "cat": "موقع أثري",
+   "hours": "7:00 ص – 4:00 م",
+   "b": "مقابر نبلاء أسوان منقورة في الجبل على الضفة الغربية.",
+   "bEn": "Tombs of Aswan's nobles cut into the hill on the west bank.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    200,
+    100,
+    20,
+    10
+   ],
+   "img": "img/sites/as7.jpg",
+   "credit": "Silar / CC BY-SA 3.0 / ويكيميديا كومنز"
+  },
+  {
+   "id": "as8",
+   "ar": "متحف النوبة",
+   "en": "Nubia Museum",
+   "cat": "متحف",
+   "hours": "9:00 ص – 5:00 م · الخميس والجمعة حتى 9:00 م",
+   "b": "متحف في أسوان عن حضارة النوبة وآثارها.",
+   "bEn": "A museum in Aswan on Nubian civilisation and its antiquities.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    400,
+    200,
+    30,
+    10
+   ],
+   "img": "img/sites/as8.jpg",
+   "credit": "Vyacheslav Argenberg / CC BY 4.0 / ويكيميديا كومنز"
+  }
+ ]
+}

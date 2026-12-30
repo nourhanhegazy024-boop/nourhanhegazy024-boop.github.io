@@ -1,0 +1,33 @@
+{
+  "name": "عرفني · Arafni",
+  "short_name": "عرفني",
+  "description": "احجز مرشدًا محليًا، صوّر النقش ليظهر شرحه، واحجز إقامتك قريبة من المواقع الأثرية.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#262321",
+  "theme_color": "#262321",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

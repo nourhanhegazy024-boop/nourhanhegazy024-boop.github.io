@@ -1,0 +1,250 @@
+{
+ "governorate": "الجيزة",
+ "governorate_en": "Giza",
+ "source": {
+  "title": "Ticket prices for visiting Archaeological sites and Museums — Ministry of Tourism and Antiquities",
+  "url": "https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf",
+  "read_on": "2026-12-20",
+  "note": "Column order in the PDF is Egyptian, Egyptian student, Foreign, Foreign student. Recorded as pr=[foreign, foreignStudent, egyptian, egyptianStudent]. A dash or a missing cell is left empty, never zero."
+ },
+ "sites": [
+  {
+   "id": "gz2",
+   "ar": "هرم خوفو",
+   "en": "Pyramid of Khufu",
+   "cat": "موقع أثري",
+   "hours": "7:00 ص – 5:00 م، مغلق 12:00 – 1:00 م",
+   "b": "الهرم الأكبر، وبوابته ودخله الداخلي بتذكرة منفصلة عن تذكرة الهضبة.",
+   "bEn": "The Great Pyramid; its entrance and inner chambers are ticketed separately from the plateau ticket.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    1000,
+    500,
+    100,
+    50
+   ],
+   "img": "img/sites/gz2.jpg",
+   "credit": "Douwe C. van der Zee / CC BY-SA 4.0 / ويكيميديا كومنز"
+  },
+  {
+   "id": "gz3",
+   "ar": "هرم خفرع",
+   "en": "Pyramid of Khafre",
+   "cat": "موقع أثري",
+   "hours": "7:00 ص – 5:00 م",
+   "b": "الهرم الثاني في الهضبة، وما زال كسوته الأصلية ظاهرة عند قمته.",
+   "bEn": "The second pyramid on the plateau, its original casing still visible at the top.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    280,
+    140,
+    30,
+    10
+   ],
+   "img": "img/sites/gz3.jpg",
+   "credit": "Daaaveee / CC BY-SA 3.0 / ويكيميديا كومنز"
+  },
+  {
+   "id": "gz4",
+   "ar": "أبو الهول",
+   "en": "The Sphinx",
+   "cat": "موقع أثري",
+   "hours": "زيارات خاصة بعد ساعات العمل الرسمية",
+   "b": "أبو الهول منقور في الصخر نفسه، والقائمة الرسمية تذكر له سعر زيارة خاصة فقط.",
+   "bEn": "The Sphinx is carved from the bedrock itself; the official list prints only a private-visit price for it.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    200,
+    null,
+    null,
+    null
+   ],
+   "img": "img/sites/gz4.jpg",
+   "credit": "Petar Milošević / CC BY-SA 4.0 / ويكيميديا كومنز"
+  },
+  {
+   "id": "gz5",
+   "ar": "مقبرة مرس عنخ الثالثة",
+   "en": "Tomb of Meresankh III",
+   "cat": "موقع أثري",
+   "hours": "7:00 ص – 5:00 م",
+   "b": "مقبرة من الدولة القديمة شرق الهضبة، جدرانها محفوظة بنقوشها.",
+   "bEn": "An Old Kingdom tomb on the east of the plateau, its walls kept with their reliefs.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    200,
+    100,
+    20,
+    5
+   ],
+   "img": "img/sites/gz5.jpg",
+   "credit": "Slyronit / CC BY-SA 4.0 / ويكيميديا كومنز"
+  },
+  {
+   "id": "gz6",
+   "ar": "جبانة العمال",
+   "en": "Workers' Cemetery",
+   "cat": "موقع أثري",
+   "hours": "7:00 ص – 5:00 م",
+   "b": "جبانة العمال الذين بنوا الأهرامات، والقائمة الرسمية تشترط خمس تذاكر على الأقل.",
+   "bEn": "The cemetery of the workers who built the pyramids; the official list asks for a minimum of five tickets.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    700,
+    null,
+    700,
+    null
+   ]
+  },
+  {
+   "id": "gz7",
+   "ar": "سقارة · التذكرة الشاملة",
+   "en": "Saqqara all-inclusive ticket",
+   "cat": "موقع أثري",
+   "hours": "8:00 ص – 4:00 م",
+   "b": "تذكرة واحدة تضم مجموعة سقارة التي تسمّيها القائمة الرسمية بالاسم.",
+   "bEn": "One ticket covering the Saqqara group the official list names by name.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    1400,
+    700,
+    120,
+    60
+   ],
+   "img": "img/sites/gz7.jpg",
+   "credit": "Wknight94 / CC BY-SA 3.0 / ويكيميديا كومنز"
+  },
+  {
+   "id": "gz8",
+   "ar": "سقارة · مقابر النبلاء ومقابر الدولة الحديثة",
+   "en": "Noblemen's Tombs and New Kingdom Tombs",
+   "cat": "موقع أثري",
+   "hours": "8:00 ص – 4:00 م",
+   "b": "تذكرة منفصلة لمقابر النبلاء ومقابر الدولة الحديثة في بوباستيوم.",
+   "bEn": "A separate ticket for the nobles' tombs and the New Kingdom tombs at Bubasteum.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    400,
+    200,
+    20,
+    10
+   ],
+   "img": "img/sites/gz8.jpg",
+   "credit": "Panegyrics of Granovetter / CC BY-SA 2.0 / ويكيميديا كومنز"
+  },
+  {
+   "id": "gz9",
+   "ar": "السرابيوم",
+   "en": "Serapeum",
+   "cat": "موقع أثري",
+   "hours": "8:00 ص – 4:00 م",
+   "b": "مدفن العجول المقدسة في سقارة، سراديب تحت الأرض.",
+   "bEn": "The burial place of the sacred bulls at Saqqara, in underground galleries.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    340,
+    170,
+    20,
+    5
+   ],
+   "img": "img/sites/gz9.jpg",
+   "credit": "Carole Raddato from FRANKFURT, Germany / CC BY-SA 2.0 / ويكيميديا كومنز"
+  },
+  {
+   "id": "gz10",
+   "ar": "مقبرة ميروكا",
+   "en": "Tomb of Mereruka",
+   "cat": "موقع أثري",
+   "hours": "8:00 ص – 4:00 م",
+   "b": "من أكبر مقابر سقارة، لوزير من الدولة القديمة.",
+   "bEn": "One of the largest tombs at Saqqara, for an Old Kingdom vizier.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    200,
+    100,
+    20,
+    5
+   ],
+   "img": "img/sites/gz10.jpg",
+   "credit": "JMCC1 (talk) / CC BY-SA 3.0 / ويكيميديا كومنز"
+  },
+  {
+   "id": "gz11",
+   "ar": "دهشور",
+   "en": "Dahshur",
+   "cat": "موقع أثري",
+   "hours": "8:00 ص – 4:00 م",
+   "b": "حقل أهرامات جنوب سقارة، وفيه الهرم المنحني وهرم أحمر.",
+   "bEn": "A pyramid field south of Saqqara, holding the Bent Pyramid and the Red Pyramid.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    200,
+    100,
+    10,
+    5
+   ],
+   "img": "img/sites/gz11.jpg",
+   "credit": "Ivrienen at English Wikipedia / CC BY 3.0 / ويكيميديا كومنز"
+  },
+  {
+   "id": "gz12",
+   "ar": "ميت رهينة (منف)",
+   "en": "Mit Rahina (Memphis)",
+   "cat": "موقع أثري",
+   "hours": "8:00 ص – 4:00 م",
+   "b": "موقع العاصمة القديمة منف، وفيه تمثال رمسيس الثاني الكبير.",
+   "bEn": "The site of the old capital Memphis, with the great colossus of Ramesses II.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    200,
+    100,
+    10,
+    5
+   ],
+   "img": "img/sites/gz12.jpg",
+   "credit": "Marie Thérèse Hébert & Jean Robert Thibault f / CC BY-SA 2.0 / ويكيميديا كومنز"
+  },
+  {
+   "id": "gz13",
+   "ar": "الواحات البحرية",
+   "en": "Bahariyya Oasis",
+   "cat": "موقع أثري",
+   "hours": "8:00 ص – 4:00 م",
+   "b": "واحة في الصحراء الغربية داخل محافظة الجيزة، وفيها آثار ومناطق صحراوية.",
+   "bEn": "An oasis in the Western Desert inside Giza governorate, with antiquities and desert country.",
+   "tags": [
+    "أسعار رسمية"
+   ],
+   "pr": [
+    400,
+    200,
+    40,
+    20
+   ],
+   "img": "img/sites/gz13.jpg",
+   "credit": "Ahmedherz / CC BY-SA 4.0 / ويكيميديا كومنز"
+  }
+ ]
+}
