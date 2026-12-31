@@ -4,7 +4,7 @@
 'use strict';
 
 function en(){return !!(window.UI&&UI.en());}
-function num(n){return en()?String(n):ar(n);}
+function num(n){return String(n);}
 
 /* ---------- normalisation: how a visitor actually types ---------- */
 function norm(s){
@@ -143,7 +143,7 @@ function guidesOfGov(g){var ids=sitesOfGov(g).map(function(s){return s.id;});
 
 /* ---------- small builders ---------- */
 function money(n){return en()?n+' EGP':num(n)+' ج.م';}
-var AD='٠١٢٣٤٥٦٧٨٩';
+var AD='0123456789';
 function lat(s){return String(s==null?'':s).replace(/[\u0660-\u0669]/g,function(d){return String(AD.indexOf(d));});}
 var CAT={'موقع أثري':'archaeological site','متحف':'museum','معبد':'temple'};
 var LG={'عربي':'Arabic','إنجليزي':'English','فرنساوي':'French','ألماني':'German','إسباني':'Spanish','إيطالي':'Italian'};
@@ -228,13 +228,13 @@ function bookingAnswer(){
    'You can walk the site with the guide, or take his recorded voice and walk alone. He is paid the same either way.',
    'The booking is recorded in the app and shown to the guide; you settle the money with him at the start of the route.',
    'The app adds 15% on each booking, shared with the guide.',
-   'A QR code sits at each site: scanning it opens the site page with the spoken sample, free and without booking.'
+   'A QR code sits at each site: scanning it opens the site page with a free sample of up to 30 seconds. The full story comes with the guide you book.'
   ]:[
    'تختار مكانًا، ثم مرشدًا عليه، ثم الساعة التي تريدها.',
    'تسير مع المرشد في الموقع، أو تأخذ صوته المسجّل وتسير وحدك. ويأخذ أجره كاملًا في الحالتين.',
    'الحجز يُسجَّل في التطبيق ويظهر للمرشد، والسداد يكون معه عند بداية المسار.',
-   'ويضيف التطبيق ١٥٪ على كل حجز، تُقسم مع المرشد.',
-   'ولكل موقع رمز QR: مسحه يفتح صفحة الموقع مع العينة المسموعة، مجانًا وبلا حجز.'
+   'ويضيف التطبيق 15٪ على كل حجز، تُقسم مع المرشد.',
+   'ولكل موقع رمز QR: مسحه يفتح صفحة الموقع مع عينة مجانية حتى 30 ثانية، والشرح الكامل مع مرشد تحجزه.'
   ],
   links:[{t:en()?'Find a guide':'ابحث عن مرشد',a:"setTab('guides');go('list')"}]
  })];
@@ -245,12 +245,12 @@ function qrAnswer(){
   lines:en()?[
    'Every site carries its own code.',
    'Scanning it opens that site: its page, its spoken sample and its guides, in the language you choose.',
-   'It is free. No booking and no account are needed for it.',
+   'The sample is free, with no booking and no account. The full story comes with the guide you book.',
    'The guide card you print carries a code that opens his profile and his sample.'
   ]:[
    'لكل موقع رمز خاص به.',
    'مسحه يفتح صفحة الموقع: العينة المسموعة والمرشدين، باللغة التي تختارها.',
-   'وهو مجاني، ولا يحتاج حجزًا ولا حسابًا.',
+   'والعينة مجانية، ولا تحتاج حجزًا ولا حسابًا. والشرح الكامل مع المرشد الذي تحجزه.',
    'وكارت المرشد المطبوع يحمل رمزًا يفتح بروفايله وعينته المسموعة.'
   ],
   links:[{t:en()?'Open the site codes':'افتح رموز المواقع',a:"setTab('qr');go('list')"}]
@@ -264,7 +264,7 @@ function sampleAnswer(){
    'The sample is free and needs no booking. The full explanation comes with the guide when you book him by the hour.',
    'The QR at the site opens the site page, where the sample sits with its guides.'
   ]:[
-   'لكل موقع عينة مسجّلة، نحو ثلاثين ثانية، بصوت مرشد مرخّص يشرح أحد نقوشه.',
+   'لكل موقع عينة مسجّلة مجانية، حتى ثلاثين ثانية، بصوت مرشد مرخّص يشرح أحد نقوشه.',
    'والعينة مجانية ولا تحتاج حجزًا. والشرح الكامل يأتي مع المرشد حين تحجزه بالساعة.',
    'ورموز QR عند المواقع تفتح صفحة الموقع، وفيها العينة والمرشدون.'
   ],
@@ -413,7 +413,7 @@ function renderBot(){
     :'أسعار ومواعيد ومرشدون، من بيانات التطبيق وحدها. وما ليس فيها أقول إنه ليس فيها.')+'</div>'
   +'<div id="botlog"></div>'
   +'<div class="pills botchips">'+chipsHTML()+'</div>';
- var bar=document.getElementById('botbar'); if(bar)bar.style.display='flex';
+ var bar=document.getElementById('botbar'); if(bar)bar.style.display=(window.curScreen==='bot')?'flex':'none';
  var inp=document.getElementById('botin');
  if(inp)inp.placeholder=en()?'Ask your question':'اكتب سؤالك';
  var sb=bar?bar.querySelector('button'):null;
@@ -425,6 +425,7 @@ function renderBot(){
 }
 
 function relang(){
+ if(window.curScreen!=='bot'){return;}
  if(HIST.length===1&&HIST[0]&&HIST[0].who==='ai'){HIST.length=0;}
  renderBot();
 }

@@ -1,6 +1,6 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#241f1b">
+<meta name="theme-color" content="#262321">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -58,6 +58,8 @@ nav button.on{color:#e2672b}
 .vvideo{z-index:1;opacity:0;transition:opacity .4s}
 .vvideo.on{opacity:1}
 .vstill{z-index:0}
+.vhero .vvideo{object-fit:cover;object-position:center 55%;z-index:1;opacity:0;transition:opacity .45s}
+.vhero .vvideo.on{opacity:1}
 .vov{position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,rgba(23,16,8,.55) 0%,rgba(23,16,8,.25) 45%,rgba(23,16,8,.92) 100%)}
 .vcontent{position:absolute;left:0;right:0;bottom:16px;text-align:center;z-index:2}
 .vcontent img{height:76px;margin:0 auto 6px;display:block}
@@ -257,9 +259,9 @@ nav button.on{color:#e2672b}
 .instbar.on{display:flex}
 .instbar .itx{flex:1;min-width:0}
 .instbar .itx b{display:block;font-size:12.5px;color:#FFFFFF}
-.instbar .itx span{display:block;font-size:10.5px;color:rgba(36,31,27,.65);margin-top:2px;line-height:1.45}
+.instbar .itx span{display:block;font-size:10.5px;color:rgba(255,255,255,.72);margin-top:2px;line-height:1.45}
 .ibtn{flex:0 0 auto;background:#e2672b;color:#FFFFFF;border:0;border-radius:12px;padding:9px 13px;font-family:'Cairo';font-weight:900;font-size:12px}
-.ix{flex:0 0 auto;background:transparent;border:0;color:rgba(36,31,27,.5);font-size:15px;padding:4px 2px;font-family:'Cairo'}
+.ix{flex:0 0 auto;background:transparent;border:0;color:rgba(255,255,255,.65);font-size:16px;padding:4px 6px;font-family:'Cairo'}
 
 /* ===== عربي / English ===== */
 .uibtn{margin-inline-start:auto;background:transparent;border:1.5px solid rgba(226,103,43,.55);color:#e2672b;font-family:'Cairo';font-weight:900;font-size:12.5px;border-radius:999px;padding:7px 13px}
@@ -355,6 +357,7 @@ body.instbar-on #app{padding-bottom:190px}
 .artbad{background:#f7f4f0;color:#262321;border-radius:16px;padding:14px;font-size:13px;line-height:1.7;font-weight:700}
 .artsrc{font-size:11px;color:#7c746b;margin-top:8px;line-height:1.6}
 .artsrc a{color:#262321}
+.nextcard{margin-top:11px;background:#fff;border:1px solid #f0d6c2;border-radius:14px;padding:13px}
 .artstat{font-size:11.5px;font-weight:900;color:#262321;margin-top:8px}
 
 /* ===== EgyptAir-style theme: navy header, white body, gold accent ===== */
@@ -435,6 +438,8 @@ nav button.on{color:var(--gold)!important}
 .stchip.pending{background:#FDF3D6;color:#8A6A12}
 .stchip.accepted{background:#E4F3E8;color:#1E6B3A}
 .stchip.declined{background:#F5E7E7;color:#8A2B2B}
+.stchip.canceled{background:#F0EDE9;color:#5A534B}
+.stchip.done{background:#E4F3E8;color:#1E6B3A}
 
 /* ===== الخريطة ===== */
 .egmap{display:block;width:100%;height:auto}
@@ -482,16 +487,21 @@ nav button.on{color:var(--gold)!important}
 .vskip{display:block;width:100%;background:none;border:0;color:#7c746b;font-family:'Cairo';font-weight:900;font-size:12px;padding:9px;cursor:pointer}
 .plink{background:none;border:0;color:#e2672b;font-family:'Cairo';font-weight:900;font-size:10.5px;padding:0;margin-inline-start:6px;cursor:pointer;text-decoration:underline}
 .pother{margin-top:8px;font-size:11px;color:#7c746b}
-#visbtn{margin-inline-start:auto;font-size:11.5px;padding:6px 11px}
-#uibtn{margin-inline-start:6px!important;font-size:11.5px;padding:6px 11px}
+#btn-ar{margin-inline-start:auto;font-size:11.5px;padding:6px 11px}
+#btn-en{margin-inline-start:6px!important;font-size:11.5px;padding:6px 11px}
+.uibtn.on{background:#e2672b;border-color:#e2672b;color:#fff}
+.herocred{position:absolute;bottom:8px;inset-inline-start:12px;font-size:10px;color:rgba(255,255,255,.82);letter-spacing:.2px}
+.gface{width:100%;aspect-ratio:1/1;overflow:hidden;background:#e7e1d9}
+.gface img{border-radius:0!important;width:100%;height:100%;object-fit:cover}
 </style>
 </head><body>
 <div id="app">
-<header><img src="img/logo-hero.png" alt="Arafni"><div class="brand">Arafni<span data-raw>عرفني</span></div><button id="visbtn" class="uibtn" onclick="visOpen()">مصري/أجنبي</button><button id="uibtn" class="uibtn" onclick="UI.toggle()">English</button></header>
-<section class="screen on" id="s-home"><div class="vhero"><img class="vimg vstill" src="img/hero-cine.jpg" alt=""><video class="vimg vvideo" id="herovid" autoplay muted loop playsinline preload="auto" poster="img/hero-cine.jpg" aria-hidden="true" tabindex="-1"><source src="video/hero-cine.mp4" type="video/mp4"></video><div class="vov"></div><div class="vcontent"><div class="bslogan">تاريخٌ يُروى بأهله.</div><div class="bt">٦٤ موقعًا في ٧ محافظات. الشرح مجانًا، والمرشد بالساعة من ٢٥٠ ج.م.</div></div></div><div class="svc" id="primary">
-<button class="srow" onclick="setTab('guides');go('list')"><span class="sic"><svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3.5 20c0-3.3 2.5-5.5 5.5-5.5S14.5 16.7 14.5 20"/><path d="M17 20V6"/><path d="M17 6h4l-2 3 2 3h-4"/></svg></span><span class="st"><b>احجز مرشدًا</b><i>من ٢٥٠ ج.م/ساعة</i></span><span class="sch">‹</span></button>
-<button class="srow" onclick="go('artifact')"><span class="sic"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2.5"/><circle cx="12" cy="13" r="3.4"/><path d="M8.5 6l1.2-2h4.6L15.5 6"/></svg></span><span class="st"><b>صوّر القطعة</b><i>٨ نقوش في المكتبة</i></span><span class="sch">‹</span></button>
-<button class="srow" onclick="setTab('qr');go('list')"><span class="sic"><svg viewBox="0 0 24 24"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8"/><path d="M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8"/><path d="M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16"/><path d="M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M4 12h16"/></svg></span><span class="st"><b>امسح واسمع</b><i>شرح مسموع مجانًا</i></span><span class="sch">‹</span></button>
+<header><img src="img/logo-hero.png" alt="Arafni"><div class="brand">Arafni<span data-raw>عرفني</span></div><button id="btn-ar" class="uibtn" lang="ar" data-raw onclick="UI.set('ar')">عربي</button><button id="btn-en" class="uibtn" lang="en" data-raw onclick="UI.set('en')">English</button></header>
+<section class="screen on" id="s-home"><div class="vhero"><img class="vimg vstill" id="heroimg" src="img/karnak.jpg" alt=""><video class="vimg vvideo" id="herovid" muted loop playsinline autoplay preload="metadata" poster="img/hero-video-poster.jpg" aria-hidden="true"><source src="video/hero-temple.mp4" type="video/mp4"></video><div class="vov"></div><div class="herocred" id="herocred"></div><div class="vcontent"><div class="bslogan">تاريخٌ يُروى بأهله.</div><div class="bt">عينة مجانية حتى 30 ثانية، والشرح الكامل مع مرشد من 250 ج.م. بالساعة.</div></div></div><div class="svc" id="primary">
+<button class="srow" onclick="setTab('guides');go('list')"><span class="sic"><svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3.5 20c0-3.3 2.5-5.5 5.5-5.5S14.5 16.7 14.5 20"/><path d="M17 20V6"/><path d="M17 6h4l-2 3 2 3h-4"/></svg></span><span class="st"><b>احجز مرشدًا</b><i>من 250 ج.م/ساعة</i></span><span class="sch">‹</span></button>
+<button class="srow" onclick="SVC.open('hub')"><span class="sic"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span class="st"><b>الخدمات</b><i>العروض والطقس والرحلات والولاء والاتصال</i></span><span class="sch">‹</span></button>
+<button class="srow" onclick="placeOpen()"><span class="sic"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span><span class="st"><b>استكشف المكان</b><i>مواعيد وتذكرة وخريطة وأماكن قريبة</i></span><span class="sch">‹</span></button>
+<button class="srow" onclick="setTab('qr');go('list')"><span class="sic"><svg viewBox="0 0 24 24"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8"/><path d="M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8"/><path d="M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16"/><path d="M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M4 12h16"/></svg></span><span class="st"><b>امسح واسمع</b><i>عينة مجانية بالكود</i></span><span class="sch">‹</span></button>
 </div><div id="home"></div></section>
 <section class="screen" id="s-list"><div class="seg" id="seg"></div><div id="items"></div></section>
 <section class="screen" id="s-gov"><button class="back" onclick="go('home')">‹ رجوع</button><div id="gov"></div></section>
@@ -505,6 +515,8 @@ nav button.on{color:var(--gold)!important}
 <section class="screen" id="s-map"><button class="back" onclick="go('list')">‹ رجوع</button><div id="mapbox"></div></section>
 <section class="screen" id="s-gmode"><div id="gmode"></div></section>
 <section class="screen" id="s-bot"><div id="botwrap"></div></section>
+<section class="screen" id="s-svc"><button class="back" onclick="go('home')">‹ رجوع</button><div id="svcbox"></div></section>
+<div class="instbar" id="instbar"><span class="itx"><b id="instt"></b><span id="insts"></span></span><button class="ibtn" id="instbtn" onclick="instGo()"></button><button class="ix" onclick="instHide()" aria-label="إغلاق">×</button></div>
 <div id="visq"><div class="vbox"><div id="visbody"></div></div></div>
 <div id="intro"><div class="introbox">
  <button class="intskip" onclick="introDone()" aria-label="skip">×</button>
@@ -514,32 +526,21 @@ nav button.on{color:var(--gold)!important}
  <button class="intghost" id="intinstall" style="display:none" onclick="introInstall()">ثبّت على الشاشة الرئيسية</button>
 </div></div>
 <div id="botbar"><input id="botin" type="text" autocomplete="off" placeholder="اكتب سؤالك"><button onclick="BOT.send()">إرسال</button></div>
+<section class="screen" id="s-place"><button class="back" onclick="go('home')">‹ رجوع</button><div id="place"></div></section>
 <section class="screen" id="s-artifact"><button class="back" onclick="go('home')">‹ رجوع</button><div id="artifact"></div></section>
 <nav><button class="on" id="nv-home" onclick="go('home')">الرئيسية</button><button id="nv-list" onclick="go('list')">استكشف</button><button id="nv-journey" onclick="go('journey')">رحلتك</button><button id="nv-mine" onclick="go('mine')">حجوزاتي</button><button id="nv-bot" onclick="go('bot')">اسأل</button></nav>
 </div>
-<script src="data/luxor-sites.js" defer></script>
-<script src="data/cairo-sites.js" defer></script><script src="data/giza-sites.js" defer></script><script src="data/aswan-sites.js" defer></script><script src="data/redsea-sites.js" defer></script>
+<script src="data/sites-all.js" defer></script>
+<script src="data/coords.js" defer></script>
 <script src="appdata.js" defer></script>
-<script src="mapdata.js" defer></script><script src="map.js" defer></script><script src="app.js" defer></script><script src="qrlib.js" defer></script><script src="bot.js" defer></script>
+<script src="mapdata.js" defer></script><script src="map.js" defer></script><script src="app.js" defer></script><script src="qrlib.js" defer></script><script src="bot.js" defer></script><script src="services.js" defer></script>
 <script>
 (function(){if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}})();
 </script>
 
 <script>
-/* الفيديو في الواجهة: يشتغل تلقائيًا، ولو مقدرش يشتغل تفضل الصورة */
-(function(){
- var v=document.getElementById('herovid'); if(!v) return;
- function start(){ if(!v.getAttribute('src')){ v.setAttribute('src','video/hero-cine.mp4'); } v.muted=true; var pp=v.play&&v.play(); if(pp&&pp.catch) pp.catch(function(){}); }
- if(document.readyState==='complete'){ setTimeout(start,300); } else { window.addEventListener('load',function(){ setTimeout(start,300); }); }
- function on(){v.classList.add('on');}
- v.addEventListener('playing',on);
- v.addEventListener('loadeddata',function(){ if(v.readyState>=2) on(); });
- var p=v.play&&v.play(); if(p&&p.catch) p.catch(function(){});
- var ds=window.navigator.connection&&(navigator.connection.saveData||/2g/.test(navigator.connection.effectiveType||''));
- if(ds){ try{v.pause();v.removeAttribute('autoplay');}catch(e){} }
-})();
 /* زرار اللغة في الهيدر: يعرض اللغة الأخرى المتاحة */
-function fixLangBtn(){var b=document.getElementById('uibtn');if(b)b.textContent=(window.UI&&UI.en())?'Arabic':'English';}
+function fixLangBtn(){}
 (function(){
  var _go=window.go;
  if(typeof _go==='function'){window.go=function(n){_go(n);fixLangBtn();};}
@@ -572,12 +573,12 @@ var artURL=null;
 function renderArtifact(){
  var lib=window.RECOG_LIB||[];
  $('#artifact').innerHTML='<div class="artwrap"><div class="artbox">'
-  +'<div class="artttl">صوّر القطعة</div>'
-  +'<div class="artsub">صوّر النقش من قريب وبإضاءة كافية. يقارن التطبيق صورتك بمكتبة قطع أبيدوس ويُظهر الشرح. المقارنة تجري على جهازك، ولا تُرفع الصورة إلى أي خادم.</div>'
-  +'<div class="artbtns"><button onclick="artPick(1)">افتح الكاميرا</button><button class="alt" onclick="artPick(0)">اختر صورة</button></div>'
+  +'<div class="artttl">'+T('صوّر القطعة','Photograph the artifact')+'</div>'
+  +'<div class="artsub">'+T('صوّر النقش من قريب وبإضاءة كافية. يقارن التطبيق صورتك بمكتبة قطع أبيدوس ويعرض بطاقة القطعة: اسمها وعصرها. المقارنة تجري على جهازك، ولا تُرفع الصورة إلى أي خادم.','Photograph the inscription close up, in good light. The app compares your photo with the Abydos library and shows the artifact card: its name and its period. The comparison runs on your device; the photo is never uploaded.')+'</div>'
+  +'<div class="artbtns"><button onclick="artPick(1)">'+T('افتح الكاميرا','Open the camera')+'</button><button class="alt" onclick="artPick(0)">'+T('اختر صورة','Choose a photo')+'</button></div>'
   +'<input id="artcam" type="file" accept="image/*" capture="environment" style="display:none" onchange="artFile(this)">'
   +'<input id="artgal" type="file" accept="image/*" style="display:none" onchange="artFile(this)">'
-  +'<div class="artsub" style="margin-top:14px;font-weight:900;color:#241f1b">أو جرّب بصورة من مكتبة أبيدوس</div>'
+  +'<div class="artsub" style="margin-top:14px;font-weight:900;color:#241f1b">'+T('أو جرّب بصورة من مكتبة أبيدوس','Or try one of the Abydos library photos')+'</div>'
   +'<div class="artlib">'+lib.map(function(x){return '<img src="'+x.img+'" alt="'+x.t+'" onclick="artUse(\''+x.id+'\')">'}).join('')+'</div>'
   +'</div><div class="artres" id="artres"></div></div>';
 }
@@ -600,16 +601,17 @@ function artShow(img,src){
  var box=document.getElementById('artres'); if(!box) return;
  if(!window.RECOG||!window.RECOG_LIB){box.innerHTML='';return;}
  var h=RECOG.queryHashes(img), r=RECOG.bestMatch(h,window.RECOG_LIB);
+ var en=window.UI&&UI.en(), it=r.item;
  if(r.ok){
   box.innerHTML='<div class="artbox" style="margin-top:14px"><img class="aimg" src="'+src+'">'
-   +'<div class="artttl" style="margin-top:12px">'+r.item.t+'</div>'
-   +'<div class="artsub">'+r.item.d+'</div>'
-   +'<div class="artstat">'+(r.d<=6?'تطابق قوي':'تطابق محتمل')+'</div>'
-   +'<div class="artsrc">الصورة المرجعية: <a href="'+r.item.u+'" target="_blank" rel="noopener">'+r.item.c+'</a></div>'
-   +'<button class="sbtn" style="margin-top:12px" onclick="setTab(\'guides\');go(\'list\')">مرشدون يشرحون هذه القطعة</button></div>';
+   +'<div class="artttl" style="margin-top:12px">'+(en&&it.tEn?it.tEn:it.t)+'</div>'
+   +'<div class="artstat" style="margin-top:8px">'+(en&&it.eEn?it.eEn:it.e)+'</div>'
+   +'<div class="artsub" style="margin-top:8px;font-size:13.5px;color:#241f1b">'+(en&&it.lEn?it.lEn:it.l)+'</div>'
+   +'<div class="artsrc">'+T('الصورة المرجعية: ','Reference image: ')+'<a href="'+it.u+'" target="_blank" rel="noopener">'+it.c+'</a></div>'
+   +'<button class="btn" style="margin-top:12px" onclick="openItem(\'g1\')">'+T('احجز مرشدًا يكمّل الحكاية','Book a guide to finish the story')+'</button></div>';
  } else {
   box.innerHTML='<div class="artbox" style="margin-top:14px"><img class="aimg" src="'+src+'">'
-   +'<div class="artbad" style="margin-top:12px">لم أتعرف على القطعة.<br>صوّر النقش كاملًا ومن مسافة قريبة، مع إضاءة كافية ودون ميل، أو اختر صورة من مكتبة أبيدوس أعلاه.</div></div>';
+   +'<div class="artbad" style="margin-top:12px">'+T('هذه القطعة ليست في مكتبة أبيدوس، فلم نعرّفها ولم نخمّن. جرّب صورة أوضح للنقش، أو اختر صورة من المكتبة أعلاه.','This artifact is not in the Abydos library, so we did not identify it and did not guess. Try a clearer photo of the inscription, or pick one from the library above.')+'</div></div>';
  }
 }
 </script>

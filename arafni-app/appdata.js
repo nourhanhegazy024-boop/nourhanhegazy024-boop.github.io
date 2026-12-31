@@ -12,7 +12,10 @@ var FACE={
  g9:{skin:'#E0B78C',shade:'#C79A6E',hair:'#2E2013',shirt:'#3B2A15',collar:'#F0E3C2',hijab:'#E8D9B0',hijabEdge:'#8A6B33',bg:'#D6C293'},
  g10:{skin:'#C08B5C',shade:'#A9714B',hair:'#8A7B63',shirt:'#4E3A1F',collar:'#FBF5E9',beard:'full',grey:1,glasses:1}
 };
+var PHOTOS={g1:'img/guides/g1.jpg',g2:'img/guides/g2.jpg',g3:'img/guides/g3.jpg',g4:'img/guides/g4.jpg',g5:'img/guides/g5.jpg',g6:'img/guides/g6.jpg',g7:'img/guides/g7.jpg',g8:'img/guides/g8.jpg',g9:'img/guides/g9.jpg',g10:'img/guides/g10.jpg'};
 function portrait(id,size){
+ var ps=size||92;
+ if(PHOTOS[id]){return '<img src="'+PHOTOS[id]+'" width="'+ps+'" height="'+ps+'" alt="" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;border-radius:50%;display:block">';}
  var f=FACE[id]||FACE.g1,s=size||92,uid='pf_'+id+'_'+s;
  var bg1=f.bg||'#E8D9B0',bg2=f.bg?'#C9B58C':'#D6C293';
  var h='<svg viewBox="0 0 120 120" width="'+s+'" height="'+s+'" role="img" aria-label="صورة المرشد">';

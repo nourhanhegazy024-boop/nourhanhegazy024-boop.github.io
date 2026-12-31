@@ -8,7 +8,12 @@ window.RECOG_LIB=[
   "t": "واجهة معبد سيتي الأول",
   "d": "صف من الأعمدة على جانبي المدخل الرئيسي، وأمامه ساحة مبلّطة واسعة.",
   "c": "Wikimedia Commons · CC BY-SA 3.0",
-  "u": "https://commons.wikimedia.org/wiki/File:AbydosFacade.jpg"
+  "u": "https://commons.wikimedia.org/wiki/File:AbydosFacade.jpg",
+  "tEn": "Facade of the temple of Seti I",
+  "e": "الأسرة 19 · عهد سيتي الأول",
+  "eEn": "19th Dynasty · reign of Seti I",
+  "l": "بُني في عهد سيتي الأول وأكمله ابنه رمسيس الثاني.",
+  "lEn": "Begun under Seti I and finished by his son Ramesses II."
  },
  {
   "id": "blocks",
@@ -18,7 +23,12 @@ window.RECOG_LIB=[
   "t": "بلوكات منقوشة أمام المعبد",
   "d": "كتل حجرية جيرية كبيرة عليها نقوش بارزة، ملقاة أمام المعبد.",
   "c": "Panegyrics of Granovetter · CC BY-SA 2.0",
-  "u": "https://commons.wikimedia.org/wiki/File:26848-_blocks_and_facade_outside_Seti_I%27s_temple_at_Abydos.jpg"
+  "u": "https://commons.wikimedia.org/wiki/File:26848-_blocks_and_facade_outside_Seti_I%27s_temple_at_Abydos.jpg",
+  "tEn": "Carved blocks outside the temple",
+  "e": "الأسرة 19 · عهد سيتي الأول",
+  "eEn": "19th Dynasty · reign of Seti I",
+  "l": "كتل منقوشة من المعبد نفسه، باقية في العراء أمام الواجهة.",
+  "lEn": "Carved blocks from the temple itself, still lying outside the facade."
  },
  {
   "id": "osireion",
@@ -28,7 +38,12 @@ window.RECOG_LIB=[
   "t": "الأوزيريون",
   "d": "القاعة الغارقة: كتل جرانيت وحجر جيري ضخمة حول ممر مائي، وسلالم تنزل إلى القاع.",
   "c": "Wikimedia Commons · CC BY 3.0",
-  "u": "https://commons.wikimedia.org/wiki/File:Osireion_01.JPG"
+  "u": "https://commons.wikimedia.org/wiki/File:Osireion_01.JPG",
+  "tEn": "The Osireion",
+  "e": "الأسرة 19 · عهد سيتي الأول",
+  "eEn": "19th Dynasty · reign of Seti I",
+  "l": "مقبرة أوزيريس الرمزية، ومنها صارت أبيدوس مركز عبادته.",
+  "lEn": "The symbolic tomb of Osiris, the reason Abydos became his cult centre."
  },
  {
   "id": "hypostyle",
@@ -38,7 +53,12 @@ window.RECOG_LIB=[
   "t": "نقش في صالة الأعمدة",
   "d": "نقش غائر لشخص واقف رافعًا يديه أمام معبود جالس، وحوله أعمدة من العلامات الهيروغليفية.",
   "c": "Wikimedia Commons · CC BY-SA 2.0",
-  "u": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Abydos,_Temple_fun%C3%A9raire_de_S%C3%A9ti_Ier,_Salle_hypostyle_de_S%C3%A9ti_Ier,_bas-relief_(49942204178).jpg"
+  "u": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Abydos,_Temple_fun%C3%A9raire_de_S%C3%A9ti_Ier,_Salle_hypostyle_de_S%C3%A9ti_Ier,_bas-relief_(49942204178).jpg",
+  "tEn": "Relief in the hypostyle hall",
+  "e": "الأسرة 19 · عهد سيتي الأول",
+  "eEn": "19th Dynasty · reign of Seti I",
+  "l": "قاعة أعمدة يملأ جدرانها نقش الملك أمام المعبودات.",
+  "lEn": "A columned hall whose walls carry the king before the gods."
  },
  {
   "id": "offering",
@@ -48,7 +68,12 @@ window.RECOG_LIB=[
   "t": "الملك يقدّم صينية قرابين",
   "d": "نقش ملوّن للملك وهو يحمل صينية قرابين بيديه، وفوق رأسه سطر من العلامات الهيروغليفية.",
   "c": "Wikimedia Commons · CC BY-SA 2.0",
-  "u": "https://commons.wikimedia.org/wiki/File:Painted_Relief_of_Seti_I_offering_a_tray_of_food_..._(36711531995).jpg"
+  "u": "https://commons.wikimedia.org/wiki/File:Painted_Relief_of_Seti_I_offering_a_tray_of_food_..._(36711531995).jpg",
+  "tEn": "The king offers a tray of food",
+  "e": "الأسرة 19 · عهد سيتي الأول",
+  "eEn": "19th Dynasty · reign of Seti I",
+  "l": "الملك يقدّم صينية القرابين بيديه، والنقش محتفظ بلونه.",
+  "lEn": "The king offers the tray himself, and the colour survives."
  },
  {
   "id": "incense",
@@ -58,7 +83,12 @@ window.RECOG_LIB=[
   "t": "الملك يقدّم البخور",
   "d": "نقش ملوّن يجمع الملك مع معبود جالس، وبينهما مِجمرة بخور.",
   "c": "Wikimedia Commons · CC BY-SA 2.0",
-  "u": "https://commons.wikimedia.org/wiki/File:Painted_Relief_of_Seti_I_offering_encense_to_Horus_..._(36316235210).jpg"
+  "u": "https://commons.wikimedia.org/wiki/File:Painted_Relief_of_Seti_I_offering_encense_to_Horus_..._(36316235210).jpg",
+  "tEn": "The king offers incense",
+  "e": "الأسرة 19 · عهد سيتي الأول",
+  "eEn": "19th Dynasty · reign of Seti I",
+  "l": "بين الملك والمعبود مجمرة بخور، والنقش ملوّن.",
+  "lEn": "An incense burner stands between the king and the god, in colour."
  },
  {
   "id": "niche",
@@ -68,7 +98,12 @@ window.RECOG_LIB=[
   "t": "بلوكة بنقش الباب الوهمي",
   "d": "كتلة حجرية كبيرة تحمل نقشًا رأسيًا يشبه الباب الوهمي، وهي واقفة في العراء.",
   "c": "Wikimedia Commons · CC BY-SA 4.0",
-  "u": "https://commons.wikimedia.org/wiki/File:Niche-like_deco_Abydos.jpg"
+  "u": "https://commons.wikimedia.org/wiki/File:Niche-like_deco_Abydos.jpg",
+  "tEn": "A block with a false-door carving",
+  "e": "الأسرة 19 · عهد سيتي الأول",
+  "eEn": "19th Dynasty · reign of Seti I",
+  "l": "كتلة عليها نقش رأسي يشبه الباب الوهمي.",
+  "lEn": "A block with a vertical carving shaped like a false door."
  },
  {
   "id": "relief2",
@@ -78,6 +113,11 @@ window.RECOG_LIB=[
   "t": "نقش الملك أمام معبودين",
   "d": "نقش غائر يجمع الملك مع معبودين، وتحفّ به أعمدة من العلامات الهيروغليفية.",
   "c": "Wikimedia Commons · CC BY-SA 2.0",
-  "u": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Abydos,_Temple_fun%C3%A9raire_de_S%C3%A9ti_Ier,_Salle_hypostyle_de_S%C3%A9ti_Ier,_bas-relief_(49943016162).jpg"
+  "u": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Abydos,_Temple_fun%C3%A9raire_de_S%C3%A9ti_Ier,_Salle_hypostyle_de_S%C3%A9ti_Ier,_bas-relief_(49943016162).jpg",
+  "tEn": "The king before two gods",
+  "e": "الأسرة 19 · عهد سيتي الأول",
+  "eEn": "19th Dynasty · reign of Seti I",
+  "l": "الملك بين معبودين، تحفّ بهما علامات الحياة.",
+  "lEn": "The king between two gods, flanked by signs of life."
  }
 ];

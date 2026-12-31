@@ -14,7 +14,7 @@ var ZOOM=null;
 function sitesWithPts(){
  var out=[];
  (DATA.sites||[]).forEach(function(s){
-  var p=MAP_PTS[s.id];
+  var p=(window.COORDS&&COORDS[s.id])||MAP_PTS[s.id];
   if(!p)return;
   var xy=px(p[0],p[1]);
   out.push({s:s,x:xy[0],y:xy[1],gv:s.gv});
@@ -139,7 +139,7 @@ function mapZoomed(gv){
  return h+'</svg>';
 }
 function mapList(gv){
- var list=(DATA.sites||[]).filter(function(s){return s.gv===gv&&MAP_PTS[s.id];});
+ var list=(DATA.sites||[]).filter(function(s){return s.gv===gv&&((window.COORDS&&COORDS[s.id])||MAP_PTS[s.id]);});
  return list.map(function(s){
   return '<button class="srow" style="margin:0 14px 8px;width:calc(100% - 28px)" onclick="openItem(\''+s.id+'\')">'
    +'<span class="st"><b>'+sname(s)+'</b><i>'+dNoGov(s)+'</i></span><span class="sch">‹</span></button>';
